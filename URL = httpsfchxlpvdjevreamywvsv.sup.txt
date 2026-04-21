@@ -1,0 +1,2 @@
+URL = https://fchxlpvdjevreamywvsv.supabase.co
+anonKey = eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZjaHhscHZkamV2cmVhbXl3dnN2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NzE4ODMzNTQsImV4cCI6MjA4NzQ1OTM1NH0.jRvJ88DDTyFUDGS5Xk2rLFU41cbGChTM62l5d3Hvmj4
